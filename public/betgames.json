@@ -1,90 +1,63 @@
 [
   {
-    "home_team": "Bayern Munchen",
-    "away_team": "Hertha BSC",
-    "home_win": 1.31,
-    "draw": 6.33,
-    "away_win": 7.67,
-    "boosted": true,
-    "kickoff": "2026-12-01T19:45:00+00:00"
-  },
-  {
-    "home_team": "Coventry",
-    "away_team": "Ipswich",
-    "home_win": 2.41,
-    "draw": 3.5,
-    "away_win": 2.95,
-    "boosted": true,
-    "kickoff": "2026-12-01T20:00:00+00:00"
-  },
-  {
-    "home_team": "Inter",
-    "away_team": "Genoa",
-    "home_win": 1.25,
-    "draw": 6.14,
-    "away_win": 10.55,
-    "boosted": true,
-    "kickoff": "2026-12-01T20:00:00+00:00"
-  },
-  {
     "home_team": "Bayer Leverkusen",
     "away_team": "RB Leipzig",
-    "home_win": 2.0,
-    "draw": 3.9,
-    "away_win": 3.4,
+    "home_win": 1.95,
+    "draw": 4.0,
+    "away_win": 3.5,
     "boosted": true,
     "kickoff": "2026-12-02T17:00:00+00:00"
   },
   {
     "home_team": "Real Sociedad",
     "away_team": "Real Madrid",
-    "home_win": 5.8,
-    "draw": 5.4,
-    "away_win": 1.46,
+    "home_win": 6.6,
+    "draw": 5.8,
+    "away_win": 1.39,
     "boosted": true,
     "kickoff": "2026-12-02T18:00:00+00:00"
   },
   {
     "home_team": "Chelsea",
     "away_team": "Crystal Palace",
-    "home_win": 1.58,
-    "draw": 4.6,
-    "away_win": 5.2,
+    "home_win": 1.55,
+    "draw": 4.7,
+    "away_win": 5.4,
     "boosted": true,
     "kickoff": "2026-12-02T19:30:00+00:00"
   },
   {
     "home_team": "Manchester City",
     "away_team": "Leeds",
-    "home_win": 1.65,
-    "draw": 4.3,
-    "away_win": 5.0,
+    "home_win": 1.63,
+    "draw": 4.4,
+    "away_win": 5.2,
     "boosted": true,
     "kickoff": "2026-12-02T19:30:00+00:00"
   },
   {
     "home_team": "Liverpool",
     "away_team": "Sunderland",
-    "home_win": 1.31,
-    "draw": 5.8,
-    "away_win": 9.4,
+    "home_win": 1.3,
+    "draw": 5.92,
+    "away_win": 10.51,
     "boosted": true,
     "kickoff": "2026-12-02T19:30:00+00:00"
   },
   {
     "home_team": "Eintracht Frankfurt",
     "away_team": "Borussia Dortmund",
-    "home_win": 3.25,
-    "draw": 3.9,
-    "away_win": 2.06,
+    "home_win": 3.3,
+    "draw": 4.0,
+    "away_win": 2.01,
     "boosted": true,
     "kickoff": "2026-12-02T19:45:00+00:00"
   },
   {
     "home_team": "Como",
     "away_team": "Cremonese",
-    "home_win": 1.21,
-    "draw": 6.8,
+    "home_win": 1.2,
+    "draw": 7.0,
     "away_win": 12.0,
     "boosted": true,
     "kickoff": "2026-12-02T20:00:00+00:00"
@@ -92,17 +65,17 @@
   {
     "home_team": "Brentford",
     "away_team": "Arsenal",
-    "home_win": 3.9,
-    "draw": 3.7,
-    "away_win": 1.94,
+    "home_win": 3.95,
+    "draw": 3.75,
+    "away_win": 1.93,
     "boosted": true,
     "kickoff": "2026-12-02T20:15:00+00:00"
   },
   {
     "home_team": "Newcastle",
     "away_team": "Manchester Utd",
-    "home_win": 2.33,
-    "draw": 3.9,
+    "home_win": 2.35,
+    "draw": 3.85,
     "away_win": 2.8,
     "boosted": true,
     "kickoff": "2026-12-02T20:15:00+00:00"
@@ -111,8 +84,8 @@
     "home_team": "Barcelona",
     "away_team": "Atletico Madrid",
     "home_win": 1.42,
-    "draw": 5.6,
-    "away_win": 6.4,
+    "draw": 5.75,
+    "away_win": 6.32,
     "boosted": true,
     "kickoff": "2026-12-02T20:30:00+00:00"
   },
@@ -128,36 +101,36 @@
   {
     "home_team": "Tottenham",
     "away_team": "Fulham",
-    "home_win": 1.75,
-    "draw": 3.9,
-    "away_win": 4.7,
+    "home_win": 1.79,
+    "draw": 3.8,
+    "away_win": 4.6,
     "boosted": true,
     "kickoff": "2026-12-03T20:00:00+00:00"
   },
   {
     "home_team": "Bayern Munchen",
     "away_team": "Paderborn",
-    "home_win": 1.25,
-    "draw": 7.44,
-    "away_win": 10.5,
+    "home_win": 1.21,
+    "draw": 7.65,
+    "away_win": 11.47,
     "boosted": true,
     "kickoff": "2026-12-04T19:30:00+00:00"
   },
   {
     "home_team": "Toulouse",
     "away_team": "Paris St Germain",
-    "home_win": 6.0,
+    "home_win": 5.8,
     "draw": 5.0,
-    "away_win": 1.49,
+    "away_win": 1.5,
     "boosted": true,
     "kickoff": "2026-12-04T19:45:00+00:00"
   },
   {
     "home_team": "Bologna",
     "away_team": "Roma",
-    "home_win": 4.7,
+    "home_win": 4.8,
     "draw": 4.1,
-    "away_win": 1.72,
+    "away_win": 1.7,
     "boosted": true,
     "kickoff": "2026-12-04T19:45:00+00:00"
   },
@@ -173,25 +146,25 @@
   {
     "home_team": "Chelsea",
     "away_team": "Liverpool",
-    "home_win": 3.1,
-    "draw": 3.85,
-    "away_win": 2.17,
+    "home_win": 3.01,
+    "draw": 3.69,
+    "away_win": 2.28,
     "boosted": true,
     "kickoff": "2026-12-05T12:30:00+00:00"
   },
   {
     "home_team": "Bayer Leverkusen",
     "away_team": "Borussia Monchengladbach",
-    "home_win": 1.31,
-    "draw": 6.4,
-    "away_win": 8.2,
+    "home_win": 1.29,
+    "draw": 6.6,
+    "away_win": 8.6,
     "boosted": true,
     "kickoff": "2026-12-05T14:30:00+00:00"
   },
   {
     "home_team": "RB Leipzig",
     "away_team": "Mainz",
-    "home_win": 1.54,
+    "home_win": 1.55,
     "draw": 5.0,
     "away_win": 5.2,
     "boosted": true,
@@ -200,27 +173,27 @@
   {
     "home_team": "Manchester Utd",
     "away_team": "Coventry",
-    "home_win": 1.5,
+    "home_win": 1.49,
     "draw": 5.0,
-    "away_win": 5.8,
+    "away_win": 6.0,
     "boosted": true,
     "kickoff": "2026-12-05T15:00:00+00:00"
   },
   {
     "home_team": "Lille",
     "away_team": "AJ Auxerre",
-    "home_win": 1.55,
+    "home_win": 1.56,
     "draw": 4.3,
-    "away_win": 6.0,
+    "away_win": 6.2,
     "boosted": true,
     "kickoff": "2026-12-05T16:15:00+00:00"
   },
   {
     "home_team": "Frosinone",
     "away_team": "Inter",
-    "home_win": 5.0,
-    "draw": 5.0,
-    "away_win": 1.56,
+    "home_win": 5.19,
+    "draw": 5.19,
+    "away_win": 1.54,
     "boosted": true,
     "kickoff": "2026-12-05T17:00:00+00:00"
   },
@@ -234,37 +207,37 @@
     "kickoff": "2026-12-05T17:30:00+00:00"
   },
   {
-    "home_team": "Paris FC",
-    "away_team": "Le Mans",
-    "home_win": 1.45,
-    "draw": 5.0,
-    "away_win": 6.8,
-    "boosted": true,
-    "kickoff": "2026-12-05T19:45:00+00:00"
-  },
-  {
     "home_team": "Napoli",
     "away_team": "Lecce",
-    "home_win": 1.36,
-    "draw": 5.4,
-    "away_win": 8.4,
+    "home_win": 1.33,
+    "draw": 5.6,
+    "away_win": 8.8,
     "boosted": true,
     "kickoff": "2026-12-05T19:45:00+00:00"
   },
   {
     "home_team": "Lens",
     "away_team": "Le Havre",
-    "home_win": 1.39,
-    "draw": 5.4,
-    "away_win": 7.6,
+    "home_win": 1.35,
+    "draw": 5.8,
+    "away_win": 8.0,
+    "boosted": true,
+    "kickoff": "2026-12-05T19:45:00+00:00"
+  },
+  {
+    "home_team": "Paris FC",
+    "away_team": "Le Mans",
+    "home_win": 1.46,
+    "draw": 4.9,
+    "away_win": 6.6,
     "boosted": true,
     "kickoff": "2026-12-05T19:45:00+00:00"
   },
   {
     "home_team": "Monaco",
     "away_team": "Angers",
-    "home_win": 1.28,
-    "draw": 6.2,
+    "home_win": 1.27,
+    "draw": 6.4,
     "away_win": 10.0,
     "boosted": true,
     "kickoff": "2026-12-05T19:45:00+00:00"
@@ -272,18 +245,18 @@
   {
     "home_team": "Barcelona",
     "away_team": "Celta Vigo",
-    "home_win": 1.12,
-    "draw": 11.0,
-    "away_win": 19.0,
+    "home_win": 1.15,
+    "draw": 9.55,
+    "away_win": 16.24,
     "boosted": true,
     "kickoff": "2026-12-05T20:00:00+00:00"
   },
   {
     "home_team": "Brentford",
     "away_team": "Manchester City",
-    "home_win": 3.55,
+    "home_win": 3.45,
     "draw": 3.95,
-    "away_win": 1.99,
+    "away_win": 2.01,
     "boosted": true,
     "kickoff": "2026-12-05T20:00:00+00:00"
   },
@@ -299,9 +272,9 @@
   {
     "home_team": "Schalke 04",
     "away_team": "Borussia Dortmund",
-    "home_win": 4.9,
+    "home_win": 4.8,
     "draw": 4.3,
-    "away_win": 1.65,
+    "away_win": 1.67,
     "boosted": true,
     "kickoff": "2026-12-06T14:30:00+00:00"
   },
@@ -310,7 +283,7 @@
     "away_team": "Real Madrid",
     "home_win": 4.8,
     "draw": 4.3,
-    "away_win": 1.66,
+    "away_win": 1.67,
     "boosted": true,
     "kickoff": "2026-12-06T15:15:00+00:00"
   },
@@ -319,23 +292,23 @@
     "away_team": "Arsenal",
     "home_win": 3.5,
     "draw": 3.55,
-    "away_win": 2.13,
+    "away_win": 2.12,
     "boosted": true,
     "kickoff": "2026-12-06T16:30:00+00:00"
   },
   {
     "home_team": "Juventus",
     "away_team": "Udinese",
-    "home_win": 1.47,
-    "draw": 4.6,
-    "away_win": 6.8,
+    "home_win": 1.46,
+    "draw": 4.7,
+    "away_win": 7.0,
     "boosted": true,
     "kickoff": "2026-12-06T17:00:00+00:00"
   },
   {
     "home_team": "AC Milan",
     "away_team": "Parma FC",
-    "home_win": 1.23,
+    "home_win": 1.22,
     "draw": 6.8,
     "away_win": 13.0,
     "boosted": true,
@@ -344,8 +317,8 @@
   {
     "home_team": "Marseille",
     "away_team": "Nice",
-    "home_win": 1.99,
-    "draw": 3.85,
+    "home_win": 1.97,
+    "draw": 3.9,
     "away_win": 3.6,
     "boosted": true,
     "kickoff": "2026-12-06T19:45:00+00:00"
@@ -353,8 +326,8 @@
   {
     "home_team": "Atletico Madrid",
     "away_team": "Betis",
-    "home_win": 1.62,
-    "draw": 4.4,
+    "home_win": 1.61,
+    "draw": 4.5,
     "away_win": 5.0,
     "boosted": true,
     "kickoff": "2026-12-06T20:00:00+00:00"
@@ -371,20 +344,200 @@
   {
     "home_team": "Sevilla FC",
     "away_team": "Malaga",
-    "home_win": 1.45,
+    "home_win": 1.46,
     "draw": 4.7,
     "away_win": 7.0,
     "boosted": true,
     "kickoff": "2026-12-07T20:00:00+00:00"
   },
   {
-    "home_team": "Hapoel Beer Sheva",
-    "away_team": "Juventus",
-    "home_win": 8.0,
-    "draw": 5.8,
-    "away_win": 1.34,
+    "home_team": "Manchester Utd",
+    "away_team": "RB Leipzig",
+    "home_win": 1.98,
+    "draw": 4.2,
+    "away_win": 3.35,
+    "boosted": true,
+    "kickoff": "2026-12-08T20:00:00+00:00"
+  },
+  {
+    "home_team": "Barcelona",
+    "away_team": "Manchester City",
+    "home_win": 1.8,
+    "draw": 4.54,
+    "away_win": 3.72,
+    "boosted": true,
+    "kickoff": "2026-12-08T20:00:00+00:00"
+  },
+  {
+    "home_team": "Bayern Munchen",
+    "away_team": "Slavia Prague",
+    "home_win": 1.21,
+    "draw": 7.46,
+    "away_win": 11.48,
+    "boosted": true,
+    "kickoff": "2026-12-08T20:00:00+00:00"
+  },
+  {
+    "home_team": "Napoli",
+    "away_team": "Brugge",
+    "home_win": 1.8,
+    "draw": 4.3,
+    "away_win": 4.0,
+    "boosted": true,
+    "kickoff": "2026-12-08T20:00:00+00:00"
+  },
+  {
+    "home_team": "Aston Villa",
+    "away_team": "Paris St Germain",
+    "home_win": 3.53,
+    "draw": 3.97,
+    "away_win": 2.0,
+    "boosted": true,
+    "kickoff": "2026-12-08T20:00:00+00:00"
+  },
+  {
+    "home_team": "Betis",
+    "away_team": "Como",
+    "home_win": 2.7,
+    "draw": 3.9,
+    "away_win": 2.43,
+    "boosted": true,
+    "kickoff": "2026-12-09T17:45:00+00:00"
+  },
+  {
+    "home_team": "Borussia Dortmund",
+    "away_team": "Inter",
+    "home_win": 2.6,
+    "draw": 3.75,
+    "away_win": 2.6,
+    "boosted": true,
+    "kickoff": "2026-12-09T20:00:00+00:00"
+  },
+  {
+    "home_team": "PSV Eindhoven",
+    "away_team": "Atletico Madrid",
+    "home_win": 3.45,
+    "draw": 4.0,
+    "away_win": 2.0,
+    "boosted": true,
+    "kickoff": "2026-12-09T20:00:00+00:00"
+  },
+  {
+    "home_team": "Arsenal",
+    "away_team": "Real Madrid",
+    "home_win": 2.25,
+    "draw": 3.85,
+    "away_win": 3.0,
+    "boosted": true,
+    "kickoff": "2026-12-09T20:00:00+00:00"
+  },
+  {
+    "home_team": "Liverpool",
+    "away_team": "FC Porto",
+    "home_win": 1.5,
+    "draw": 4.8,
+    "away_win": 6.0,
+    "boosted": true,
+    "kickoff": "2026-12-09T20:00:00+00:00"
+  },
+  {
+    "home_team": "Marseille",
+    "away_team": "Celta Vigo",
+    "home_win": 2.37,
+    "draw": 3.4,
+    "away_win": 3.0,
     "boosted": true,
     "kickoff": "2026-12-10T17:45:00+00:00"
+  },
+  {
+    "home_team": "Jagiellonia",
+    "away_team": "Crystal Palace",
+    "home_win": 4.6,
+    "draw": 4.2,
+    "away_win": 1.68,
+    "boosted": true,
+    "kickoff": "2026-12-10T17:45:00+00:00"
+  },
+  {
+    "home_team": "Anderlecht",
+    "away_team": "Hoffenheim",
+    "home_win": 2.6,
+    "draw": 3.75,
+    "away_win": 2.5,
+    "boosted": true,
+    "kickoff": "2026-12-10T17:45:00+00:00"
+  },
+  {
+    "home_team": "Omonia Nicosia",
+    "away_team": "Celtic",
+    "home_win": 3.15,
+    "draw": 3.7,
+    "away_win": 2.17,
+    "boosted": true,
+    "kickoff": "2026-12-10T17:45:00+00:00"
+  },
+  {
+    "home_team": "Hapoel Beer Sheva",
+    "away_team": "Juventus",
+    "home_win": 8.4,
+    "draw": 5.8,
+    "away_win": 1.32,
+    "boosted": true,
+    "kickoff": "2026-12-10T17:45:00+00:00"
+  },
+  {
+    "home_team": "Bournemouth",
+    "away_team": "Viktoria Plzen",
+    "home_win": 1.21,
+    "draw": 7.4,
+    "away_win": 12.0,
+    "boosted": true,
+    "kickoff": "2026-12-10T20:00:00+00:00"
+  },
+  {
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Besiktas",
+    "home_win": 1.57,
+    "draw": 4.6,
+    "away_win": 5.0,
+    "boosted": true,
+    "kickoff": "2026-12-10T20:00:00+00:00"
+  },
+  {
+    "home_team": "Lyon",
+    "away_team": "Union Saint Gilloise",
+    "home_win": 2.15,
+    "draw": 3.6,
+    "away_win": 3.25,
+    "boosted": true,
+    "kickoff": "2026-12-10T20:00:00+00:00"
+  },
+  {
+    "home_team": "SL Benfica",
+    "away_team": "OFI Crete",
+    "home_win": 1.12,
+    "draw": 9.6,
+    "away_win": 18.0,
+    "boosted": true,
+    "kickoff": "2026-12-10T20:00:00+00:00"
+  },
+  {
+    "home_team": "AC Milan",
+    "away_team": "Sunderland",
+    "home_win": 1.87,
+    "draw": 3.7,
+    "away_win": 4.1,
+    "boosted": true,
+    "kickoff": "2026-12-10T20:00:00+00:00"
+  },
+  {
+    "home_team": "Real Sociedad",
+    "away_team": "SCU Torreense",
+    "home_win": 1.23,
+    "draw": 7.0,
+    "away_win": 11.0,
+    "boosted": true,
+    "kickoff": "2026-12-10T20:00:00+00:00"
   },
   {
     "home_team": "Brighton",
@@ -398,9 +551,9 @@
   {
     "home_team": "Malaga",
     "away_team": "Barcelona",
-    "home_win": 13.0,
-    "draw": 8.8,
-    "away_win": 1.18,
+    "home_win": 14.0,
+    "draw": 9.0,
+    "away_win": 1.17,
     "boosted": true,
     "kickoff": "2026-12-12T17:30:00+00:00"
   },
@@ -434,45 +587,45 @@
   {
     "home_team": "Crystal Palace",
     "away_team": "Sunderland",
-    "home_win": 1.95,
+    "home_win": 1.99,
     "draw": 3.45,
-    "away_win": 3.6,
+    "away_win": 3.5,
     "boosted": true,
     "kickoff": "2026-12-16T19:30:00+00:00"
   },
   {
     "home_team": "Liverpool",
     "away_team": "Bournemouth",
-    "home_win": 1.61,
-    "draw": 3.95,
-    "away_win": 4.8,
+    "home_win": 1.67,
+    "draw": 3.85,
+    "away_win": 4.5,
     "boosted": true,
     "kickoff": "2026-12-16T20:00:00+00:00"
   },
   {
     "home_team": "Fleetwood Town",
     "away_team": "Everton",
-    "home_win": 11.0,
-    "draw": 6.0,
-    "away_win": 1.22,
+    "home_win": 10.0,
+    "draw": 5.8,
+    "away_win": 1.23,
     "boosted": true,
     "kickoff": "2026-12-17T20:00:00+00:00"
   },
   {
     "home_team": "Inter",
     "away_team": "Lazio",
-    "home_win": 1.53,
-    "draw": 4.4,
-    "away_win": 6.2,
+    "home_win": 1.62,
+    "draw": 4.14,
+    "away_win": 5.58,
     "boosted": true,
     "kickoff": "2026-12-22T20:00:00+00:00"
   },
   {
-    "home_team": "Belgium",
-    "away_team": "Germany",
-    "home_win": 2.55,
-    "draw": 3.35,
-    "away_win": 2.38,
+    "home_team": "Bosnia and Herzegovina",
+    "away_team": "Denmark",
+    "home_win": 2.95,
+    "draw": 3.45,
+    "away_win": 2.06,
     "boosted": true,
     "kickoff": "2027-03-25T19:45:00+00:00"
   },
@@ -486,11 +639,11 @@
     "kickoff": "2027-03-25T19:45:00+00:00"
   },
   {
-    "home_team": "Bosnia and Herzegovina",
-    "away_team": "Denmark",
-    "home_win": 2.95,
-    "draw": 3.45,
-    "away_win": 2.06,
+    "home_team": "Belgium",
+    "away_team": "Germany",
+    "home_win": 2.55,
+    "draw": 3.35,
+    "away_win": 2.38,
     "boosted": true,
     "kickoff": "2027-03-25T19:45:00+00:00"
   },
@@ -513,6 +666,15 @@
     "kickoff": "2027-03-27T17:00:00+00:00"
   },
   {
+    "home_team": "Slovenia",
+    "away_team": "Wales",
+    "home_win": 2.47,
+    "draw": 3.25,
+    "away_win": 2.48,
+    "boosted": true,
+    "kickoff": "2027-03-27T19:45:00+00:00"
+  },
+  {
     "home_team": "Ireland",
     "away_team": "Croatia",
     "home_win": 3.95,
@@ -531,972 +693,947 @@
     "kickoff": "2027-03-27T19:45:00+00:00"
   },
   {
-    "home_team": "Slovenia",
-    "away_team": "Wales",
-    "home_win": 2.47,
-    "draw": 3.25,
-    "away_win": 2.48,
-    "boosted": true,
-    "kickoff": "2027-03-27T19:45:00+00:00"
+    "home_team": "Manila Digger FC",
+    "away_team": "Mendiola FC",
+    "home_win": 1.02,
+    "draw": 11.0,
+    "away_win": 21.0,
+    "kickoff": "2026-12-02T08:00:00.000Z"
   },
   {
-    "home_team": "Thailand W",
-    "away_team": "Malawi W",
-    "home_win": 6.0,
-    "draw": 5.2,
-    "away_win": 1.31,
-    "kickoff": "2026-12-01T07:00:00.000Z"
-  },
-  {
-    "home_team": "Huda Hue",
-    "away_team": "PHO Hien FC",
-    "home_win": 6.0,
-    "draw": 4.3,
-    "away_win": 1.39,
-    "kickoff": "2026-12-01T08:30:00.000Z"
-  },
-  {
-    "home_team": "Dong Tam Long An",
-    "away_team": "LAM Dong",
-    "home_win": 1.54,
-    "draw": 3.65,
-    "away_win": 5.0,
-    "kickoff": "2026-12-01T08:30:00.000Z"
-  },
-  {
-    "home_team": "US Lecce U20",
-    "away_team": "Cagliari Calcio U20",
-    "home_win": 1.83,
-    "draw": 3.5,
-    "away_win": 3.5,
-    "kickoff": "2026-12-01T09:30:00.000Z"
-  },
-  {
-    "home_team": "SS Lazio U20",
-    "away_team": "Cremonese Youth",
-    "home_win": 1.68,
-    "draw": 3.75,
-    "away_win": 3.85,
-    "kickoff": "2026-12-01T10:00:00.000Z"
-  },
-  {
-    "home_team": "Pohang Steelers",
-    "away_team": "Shanghai port",
-    "home_win": 2.39,
-    "draw": 3.45,
-    "away_win": 2.47,
-    "kickoff": "2026-12-01T10:00:00.000Z"
-  },
-  {
-    "home_team": "Vissel Kobe",
-    "away_team": "Newcastle Jets",
-    "home_win": 1.1,
-    "draw": 7.8,
-    "away_win": 13.0,
-    "kickoff": "2026-12-01T10:00:00.000Z"
-  },
-  {
-    "home_team": "Kashiwa Reysol",
-    "away_team": "Cong Anh Nhan Dan",
-    "home_win": 1.21,
-    "draw": 6.0,
-    "away_win": 8.6,
-    "kickoff": "2026-12-01T10:00:00.000Z"
-  },
-  {
-    "home_team": "Bursa Nilufer FK",
-    "away_team": "Caykur Rizespor",
-    "home_win": 12.0,
-    "draw": 6.6,
-    "away_win": 1.19,
-    "kickoff": "2026-12-01T10:00:00.000Z"
-  },
-  {
-    "home_team": "Myanmar W",
-    "away_team": "Hong Kong W",
-    "home_win": 1.17,
-    "draw": 6.0,
-    "away_win": 9.8,
-    "kickoff": "2026-12-01T10:30:00.000Z"
-  },
-  {
-    "home_team": "Manisa BBSK",
-    "away_team": "Sebat Genclik Spor",
-    "home_win": 2.22,
-    "draw": 3.75,
-    "away_win": 2.75,
-    "kickoff": "2026-12-01T10:30:00.000Z"
-  },
-  {
-    "home_team": "Bandirmaspor",
-    "away_team": "Osmanlispor",
-    "home_win": 1.39,
-    "draw": 4.8,
-    "away_win": 6.6,
-    "kickoff": "2026-12-01T10:30:00.000Z"
-  },
-  {
-    "home_team": "Sanliurfaspor",
-    "away_team": "Umraniyespor",
-    "home_win": 3.1,
-    "draw": 3.85,
-    "away_win": 2.01,
-    "kickoff": "2026-12-01T10:30:00.000Z"
-  },
-  {
-    "home_team": "Real Kashmir",
-    "away_team": "Samaleswari SC",
-    "home_win": 1.43,
-    "draw": 4.5,
-    "away_win": 5.2,
-    "kickoff": "2026-12-01T10:30:00.000Z"
-  },
-  {
-    "home_team": "Gil Vicente FC U23",
-    "away_team": "Torreense U23",
-    "home_win": 3.05,
-    "draw": 3.65,
-    "away_win": 1.93,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "Academico Viseu U23",
-    "away_team": "Santa Clara U23",
-    "home_win": 1.55,
-    "draw": 4.0,
-    "away_win": 4.4,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "CS Maritimo U23",
-    "away_team": "SC Farense U23",
-    "home_win": 3.3,
-    "draw": 3.45,
-    "away_win": 1.9,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "France W U19",
-    "away_team": "Croatia W U19",
-    "home_win": 1.11,
-    "draw": 6.8,
-    "away_win": 14.0,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "FK Skopje",
-    "away_team": "KF Shkendija Haracine",
-    "home_win": 3.2,
-    "draw": 2.75,
-    "away_win": 2.24,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "Avia Swidnik",
-    "away_team": "Gornik Zabrze",
-    "home_win": 5.6,
-    "draw": 4.4,
-    "away_win": 1.4,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "Hung Yen FC",
-    "away_team": "DH van Hien",
-    "home_win": 1.39,
-    "draw": 4.0,
-    "away_win": 6.6,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "Thai Nguyen FC",
-    "away_team": "Gia Dinh",
-    "home_win": 1.55,
-    "draw": 3.65,
-    "away_win": 5.0,
-    "kickoff": "2026-12-01T11:00:00.000Z"
-  },
-  {
-    "home_team": "MES Rafsanjan FC",
-    "away_team": "FC Fard Alborz",
-    "home_win": 2.38,
-    "draw": 2.95,
-    "away_win": 2.8,
-    "kickoff": "2026-12-01T11:30:00.000Z"
-  },
-  {
-    "home_team": "China W",
-    "away_team": "Albania  W",
-    "home_win": 1.05,
-    "draw": 9.6,
-    "away_win": 16.0,
-    "kickoff": "2026-12-01T11:35:00.000Z"
-  },
-  {
-    "home_team": "Serbia W",
-    "away_team": "Hungary W",
-    "home_win": 1.71,
-    "draw": 3.55,
-    "away_win": 4.0,
-    "kickoff": "2026-12-01T12:00:00.000Z"
-  },
-  {
-    "home_team": "Balikesirspor",
-    "away_team": "Istanbulspor",
-    "home_win": 3.0,
+    "home_team": "Bhutan W",
+    "away_team": "Indonesia W",
+    "home_win": 5.0,
     "draw": 3.95,
-    "away_win": 2.03,
-    "kickoff": "2026-12-01T12:00:00.000Z"
+    "away_win": 1.5,
+    "kickoff": "2026-12-02T08:30:00.000Z"
   },
   {
-    "home_team": "Sheffield Wednesday U21",
-    "away_team": "Barnsley U21",
-    "home_win": 2.19,
-    "draw": 4.2,
-    "away_win": 2.36,
-    "kickoff": "2026-12-01T12:00:00.000Z"
-  },
-  {
-    "home_team": "Persijap Jepara",
-    "away_team": "Persepam MU",
-    "home_win": 4.2,
-    "draw": 3.45,
-    "away_win": 1.69,
-    "kickoff": "2026-12-01T12:00:00.000Z"
-  },
-  {
-    "home_team": "Isenmulang Kalteng FC",
-    "away_team": "Rans Nusantara",
-    "home_win": 1.8,
-    "draw": 3.25,
-    "away_win": 3.85,
-    "kickoff": "2026-12-01T12:00:00.000Z"
-  },
-  {
-    "home_team": "Bregalnica Stip",
-    "away_team": "Sileks",
-    "home_win": 3.35,
-    "draw": 3.15,
-    "away_win": 1.99,
-    "kickoff": "2026-12-01T12:00:00.000Z"
-  },
-  {
-    "home_team": "Buriram Utd",
-    "away_team": "Kyoto Sanga",
-    "home_win": 2.5,
-    "draw": 3.25,
-    "away_win": 2.45,
-    "kickoff": "2026-12-01T12:15:00.000Z"
-  },
-  {
-    "home_team": "Beijing Guoan",
-    "away_team": "Ratchaburi",
-    "home_win": 1.45,
-    "draw": 4.5,
-    "away_win": 5.0,
-    "kickoff": "2026-12-01T12:15:00.000Z"
-  },
-  {
-    "home_team": "Johor Darul Takzim",
-    "away_team": "Daejeon Citizen",
-    "home_win": 1.45,
-    "draw": 4.3,
-    "away_win": 5.2,
-    "kickoff": "2026-12-01T12:15:00.000Z"
-  },
-  {
-    "home_team": "AL Bukayriyah FC",
-    "away_team": "AL Ula",
-    "home_win": 9.8,
-    "draw": 5.6,
-    "away_win": 1.23,
-    "kickoff": "2026-12-01T12:20:00.000Z"
-  },
-  {
-    "home_team": "AL Tai",
-    "away_team": "Al-Jabalain",
-    "home_win": 6.0,
-    "draw": 4.0,
-    "away_win": 1.49,
-    "kickoff": "2026-12-01T12:20:00.000Z"
-  },
-  {
-    "home_team": "AL Jandal",
-    "away_team": "Jeddah Club",
-    "home_win": 1.98,
-    "draw": 3.15,
-    "away_win": 3.7,
-    "kickoff": "2026-12-01T12:25:00.000Z"
-  },
-  {
-    "home_team": "Gaziantep BB",
-    "away_team": "Aliaga Futbol",
-    "home_win": 1.37,
-    "draw": 5.0,
-    "away_win": 6.6,
-    "kickoff": "2026-12-01T12:30:00.000Z"
-  },
-  {
-    "home_team": "Iceland W U19",
-    "away_team": "Belgium W U19",
-    "home_win": 2.2,
-    "draw": 3.3,
-    "away_win": 2.75,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Netherlands W U19",
-    "away_team": "Slovenia W U19",
-    "home_win": 1.07,
-    "draw": 7.4,
-    "away_win": 19.0,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Olympique Akbou",
-    "away_team": "ZR Temouchent",
-    "home_win": 1.61,
-    "draw": 3.2,
-    "away_win": 6.0,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Charlton Athletic U21",
-    "away_team": "Queens Park Rangers U21",
-    "home_win": 1.67,
+    "home_team": "Psim Yogyakarta",
+    "away_team": "Persikad Depok",
+    "home_win": 1.6,
     "draw": 4.4,
-    "away_win": 3.4,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Coventry City U21",
-    "away_team": "Bristol City U21",
-    "home_win": 2.13,
-    "draw": 3.9,
-    "away_win": 2.55,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Hull City U21",
-    "away_team": "Sheffield United U21",
-    "home_win": 2.47,
-    "draw": 3.7,
-    "away_win": 2.24,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Huddersfield Town U21",
-    "away_team": "Fleetwood Town U21",
-    "home_win": 1.34,
-    "draw": 5.4,
-    "away_win": 5.2,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Chanmari FC",
-    "away_team": "Mohammedan SC",
-    "home_win": 1.24,
-    "draw": 5.4,
-    "away_win": 7.8,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Naft Gachsaran",
-    "away_team": "Naft Masjed Soleyman FC",
-    "home_win": 2.21,
-    "draw": 2.95,
-    "away_win": 3.0,
-    "kickoff": "2026-12-01T13:00:00.000Z"
-  },
-  {
-    "home_team": "Papua New Guinea W",
-    "away_team": "Taiwan W",
-    "home_win": 30.0,
-    "draw": 13.0,
-    "away_win": 1.07,
-    "kickoff": "2026-12-01T14:00:00.000Z"
-  },
-  {
-    "home_team": "AL Shamal Future",
-    "away_team": "Umm Salal SC",
-    "home_win": 17.0,
-    "draw": 6.0,
-    "away_win": 1.11,
-    "kickoff": "2026-12-01T14:15:00.000Z"
-  },
-  {
-    "home_team": "AL Tadamon",
-    "away_team": "AL Arabi",
-    "home_win": 6.6,
-    "draw": 4.6,
-    "away_win": 1.33,
-    "kickoff": "2026-12-01T14:20:00.000Z"
-  },
-  {
-    "home_team": "Genoa CFC U20",
-    "away_team": "Empoli FC",
-    "home_win": 2.23,
-    "draw": 3.2,
-    "away_win": 2.75,
-    "kickoff": "2026-12-01T14:30:00.000Z"
-  },
-  {
-    "home_team": "AL Adalh",
-    "away_team": "Al Raed Club",
-    "home_win": 2.75,
-    "draw": 3.35,
-    "away_win": 2.34,
-    "kickoff": "2026-12-01T14:30:00.000Z"
-  },
-  {
-    "home_team": "FC Vizela U23",
-    "away_team": "SP. Braga U23",
-    "home_win": 2.7,
-    "draw": 3.55,
-    "away_win": 2.13,
-    "kickoff": "2026-12-01T15:00:00.000Z"
-  },
-  {
-    "home_team": "Leixoes SC U23",
-    "away_team": "Moreirense FC U23",
-    "home_win": 3.05,
-    "draw": 3.45,
-    "away_win": 1.99,
-    "kickoff": "2026-12-01T15:00:00.000Z"
-  },
-  {
-    "home_team": "South Korea W",
-    "away_team": "Belgium W",
-    "home_win": 2.34,
-    "draw": 3.5,
-    "away_win": 2.45,
-    "kickoff": "2026-12-01T15:00:00.000Z"
-  },
-  {
-    "home_team": "Isparta 32 Spor",
-    "away_team": "Alanyaspor",
-    "home_win": 7.8,
-    "draw": 4.9,
-    "away_win": 1.34,
-    "kickoff": "2026-12-01T15:00:00.000Z"
-  },
-  {
-    "home_team": "National Bank",
-    "away_team": "Smouha Club",
-    "home_win": 2.23,
-    "draw": 2.6,
-    "away_win": 3.45,
-    "kickoff": "2026-12-01T15:00:00.000Z"
-  },
-  {
-    "home_team": "Saburtalo Tbilisi",
-    "away_team": "Dinamo Batumi",
-    "home_win": 2.47,
-    "draw": 3.0,
-    "away_win": 2.6,
-    "kickoff": "2026-12-01T15:00:00.000Z"
-  },
-  {
-    "home_team": "Slovenia W",
-    "away_team": "Netherlands W",
-    "home_win": 8.6,
-    "draw": 5.8,
-    "away_win": 1.2,
-    "kickoff": "2026-12-01T16:00:00.000Z"
-  },
-  {
-    "home_team": "Northern Ireland W",
-    "away_team": "Greece W",
-    "home_win": 2.31,
-    "draw": 3.15,
-    "away_win": 2.7,
-    "kickoff": "2026-12-01T16:00:00.000Z"
-  },
-  {
-    "home_team": "Ivory Coast W",
-    "away_team": "Senegal W",
-    "home_win": 1.61,
-    "draw": 4.2,
-    "away_win": 3.85,
-    "kickoff": "2026-12-01T16:00:00.000Z"
-  },
-  {
-    "home_team": "JS Saoura",
-    "away_team": "JS Kabylie",
-    "home_win": 3.2,
-    "draw": 2.7,
-    "away_win": 2.4,
-    "kickoff": "2026-12-01T16:00:00.000Z"
-  },
-  {
-    "home_team": "Ben Aknoun",
-    "away_team": "MC Oran",
-    "home_win": 2.95,
-    "draw": 2.65,
-    "away_win": 2.65,
-    "kickoff": "2026-12-01T16:00:00.000Z"
-  },
-  {
-    "home_team": "Bouri",
-    "away_team": "ISA Town",
-    "home_win": 2.5,
-    "draw": 3.25,
-    "away_win": 2.43,
-    "kickoff": "2026-12-01T16:00:00.000Z"
-  },
-  {
-    "home_team": "Busaiteen",
-    "away_team": "Al-Budaiya",
-    "home_win": 3.95,
-    "draw": 3.55,
-    "away_win": 1.71,
-    "kickoff": "2026-12-01T16:00:00.000Z"
-  },
-  {
-    "home_team": "Finland W",
-    "away_team": "Italy W",
-    "home_win": 4.0,
-    "draw": 3.3,
-    "away_win": 1.76,
-    "kickoff": "2026-12-01T16:30:00.000Z"
-  },
-  {
-    "home_team": "Uzbekistan W",
-    "away_team": "Ghana W",
-    "home_win": 7.2,
-    "draw": 4.7,
-    "away_win": 1.46,
-    "kickoff": "2026-12-01T16:30:00.000Z"
-  },
-  {
-    "home_team": "Qalali",
-    "away_team": "Al Ittihad Bhr",
-    "home_win": 17.0,
-    "draw": 8.0,
-    "away_win": 1.07,
-    "kickoff": "2026-12-01T16:30:00.000Z"
-  },
-  {
-    "home_team": "Khor SC",
-    "away_team": "Muaither SC",
-    "home_win": 1.49,
-    "draw": 4.2,
-    "away_win": 4.8,
-    "kickoff": "2026-12-01T16:30:00.000Z"
-  },
-  {
-    "home_team": "Al Kuwait SC",
-    "away_team": "Al Salmiyah",
-    "home_win": 1.32,
-    "draw": 4.6,
-    "away_win": 6.8,
-    "kickoff": "2026-12-01T16:35:00.000Z"
-  },
-  {
-    "home_team": "Stuttgart",
-    "away_team": "Dynamo Dresden",
-    "home_win": 1.26,
-    "draw": 6.8,
-    "away_win": 9.0,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Holstein Kiel",
-    "away_team": "FC Koln",
-    "home_win": 4.0,
-    "draw": 4.1,
-    "away_win": 1.8,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "FC Penafiel U23",
-    "away_team": "Estoril Praia U23",
-    "home_win": 2.22,
-    "draw": 3.45,
-    "away_win": 2.65,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Ukraine W",
-    "away_team": "England W",
-    "home_win": 22.0,
-    "draw": 9.0,
-    "away_win": 1.04,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Poland W",
-    "away_team": "Ireland W",
-    "home_win": 2.32,
-    "draw": 3.1,
-    "away_win": 2.75,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Portugal W",
-    "away_team": "Iceland W",
-    "home_win": 1.99,
-    "draw": 3.2,
-    "away_win": 3.25,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Gerasd. Stammersd.",
-    "away_team": "Red Star Penzing",
-    "home_win": 6.2,
-    "draw": 4.5,
-    "away_win": 1.35,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Radnik Bijeljina",
-    "away_team": "Celik Zenica",
-    "home_win": 1.72,
-    "draw": 3.4,
-    "away_win": 4.2,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "AEK Larnaca",
-    "away_team": "AEL Limassol",
-    "home_win": 1.55,
-    "draw": 3.9,
-    "away_win": 4.9,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Cardiff City U21",
-    "away_team": "Colchester United U21",
-    "home_win": 1.38,
-    "draw": 5.2,
-    "away_win": 5.0,
-    "kickoff": "2026-12-01T17:00:00.000Z"
-  },
-  {
-    "home_team": "Karabuk Idmanyurdu Spor",
-    "away_team": "Konyaspor",
-    "home_win": 3.15,
-    "draw": 3.8,
-    "away_win": 1.99,
-    "kickoff": "2026-12-01T17:30:00.000Z"
-  },
-  {
-    "home_team": "Ironi Tiberias",
-    "away_team": "Hapoel Ramat Gan",
-    "home_win": 2.5,
-    "draw": 3.3,
-    "away_win": 2.5,
-    "kickoff": "2026-12-01T17:30:00.000Z"
-  },
-  {
-    "home_team": "Waalwick",
-    "away_team": "Cambuur",
-    "home_win": 2.85,
-    "draw": 3.7,
-    "away_win": 2.09,
-    "kickoff": "2026-12-01T17:45:00.000Z"
-  },
-  {
-    "home_team": "Maccabi Petach Tikva",
-    "away_team": "Hapoel Petah Tikva",
-    "home_win": 2.02,
-    "draw": 3.35,
-    "away_win": 3.25,
-    "kickoff": "2026-12-01T17:45:00.000Z"
-  },
-  {
-    "home_team": "Hapoel Katamon",
-    "away_team": "Hapoel Haifa",
-    "home_win": 2.7,
-    "draw": 3.35,
-    "away_win": 2.33,
-    "kickoff": "2026-12-01T17:45:00.000Z"
-  },
-  {
-    "home_team": "Reus FC Reddis",
-    "away_team": "Racing Santander",
-    "home_win": 6.6,
-    "draw": 5.2,
-    "away_win": 1.4,
-    "kickoff": "2026-12-01T18:00:00.000Z"
-  },
-  {
-    "home_team": "Antequera CF",
-    "away_team": "Levante",
-    "home_win": 4.5,
-    "draw": 4.1,
-    "away_win": 1.68,
-    "kickoff": "2026-12-01T18:00:00.000Z"
-  },
-  {
-    "home_team": "Switzerland W",
-    "away_team": "Austria W",
-    "home_win": 1.96,
-    "draw": 3.25,
-    "away_win": 3.35,
-    "kickoff": "2026-12-01T18:00:00.000Z"
-  },
-  {
-    "home_team": "Germany W U19",
-    "away_team": "Norway W U19",
-    "home_win": 1.36,
-    "draw": 4.8,
-    "away_win": 5.8,
-    "kickoff": "2026-12-01T18:00:00.000Z"
-  },
-  {
-    "home_team": "Pyramids FC",
-    "away_team": "Future FC",
-    "home_win": 1.95,
-    "draw": 3.05,
-    "away_win": 3.55,
-    "kickoff": "2026-12-01T18:00:00.000Z"
-  },
-  {
-    "home_team": "Ironi Kiryat Shmona",
-    "away_team": "Maccabi Tel Aviv",
-    "home_win": 6.8,
-    "draw": 5.0,
-    "away_win": 1.32,
-    "kickoff": "2026-12-01T18:00:00.000Z"
-  },
-  {
-    "home_team": "SC Bruhl",
-    "away_team": "FC Aarau",
-    "home_win": 3.35,
-    "draw": 3.4,
-    "away_win": 1.9,
-    "kickoff": "2026-12-01T18:00:00.000Z"
-  },
-  {
-    "home_team": "Huesca",
-    "away_team": "Girona",
-    "home_win": 3.8,
-    "draw": 3.5,
-    "away_win": 1.96,
-    "kickoff": "2026-12-01T18:30:00.000Z"
-  },
-  {
-    "home_team": "Morocco W",
-    "away_team": "Venezuela W",
-    "home_win": 2.8,
-    "draw": 3.1,
-    "away_win": 2.27,
-    "kickoff": "2026-12-01T18:30:00.000Z"
-  },
-  {
-    "home_team": "Leyton Orient",
-    "away_team": "Peterborough",
-    "home_win": 2.07,
-    "draw": 3.7,
-    "away_win": 3.05,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Albacete Balompie",
-    "away_team": "Las Palmas UD",
-    "home_win": 1.98,
-    "draw": 3.5,
     "away_win": 3.7,
-    "kickoff": "2026-12-01T19:00:00.000Z"
+    "kickoff": "2026-12-02T08:30:00.000Z"
   },
   {
-    "home_team": "Ponferradina",
-    "away_team": "FC Andorra",
-    "home_win": 2.36,
-    "draw": 3.35,
-    "away_win": 3.0,
-    "kickoff": "2026-12-01T19:00:00.000Z"
+    "home_team": "Australia W",
+    "away_team": "Colombia W",
+    "home_win": 1.72,
+    "draw": 3.7,
+    "away_win": 3.75,
+    "kickoff": "2026-12-02T08:35:00.000Z"
   },
   {
-    "home_team": "CR Belouizdad",
-    "away_team": "AS Douanes Nouakchott",
-    "home_win": 1.15,
-    "draw": 5.6,
-    "away_win": 14.0,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Willem II",
-    "away_team": "Excelsior",
-    "home_win": 3.2,
-    "draw": 3.5,
-    "away_win": 1.99,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Almere City",
-    "away_team": "Vvsb",
-    "home_win": 1.06,
-    "draw": 10.0,
-    "away_win": 19.0,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Amsterdam FC",
-    "away_team": "Purmersteijn",
-    "home_win": 1.43,
-    "draw": 4.6,
-    "away_win": 5.6,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "NAC Breda",
-    "away_team": "SC Genemuiden",
-    "home_win": 1.19,
-    "draw": 6.0,
-    "away_win": 11.0,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "South Africa W",
-    "away_team": "Ecuador W",
-    "home_win": 2.23,
-    "draw": 3.55,
-    "away_win": 3.25,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Manchester City U21",
-    "away_team": "Gnk Dinamo Zagreb U21",
-    "home_win": 1.48,
-    "draw": 4.5,
-    "away_win": 4.5,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Nykobing FC",
-    "away_team": "Brondby IF",
-    "home_win": 6.4,
-    "draw": 4.8,
-    "away_win": 1.33,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Wycombe Wanderers Reserve",
-    "away_team": "Derby County U23",
-    "home_win": 2.21,
-    "draw": 4.0,
-    "away_win": 2.5,
-    "kickoff": "2026-12-01T19:00:00.000Z"
-  },
-  {
-    "home_team": "Wales W",
-    "away_team": "Norway W",
-    "home_win": 6.6,
+    "home_team": "FC Seoul",
+    "away_team": "Melbourne Victory",
+    "home_win": 1.47,
     "draw": 4.2,
-    "away_win": 1.36,
-    "kickoff": "2026-12-01T19:15:00.000Z"
+    "away_win": 5.0,
+    "kickoff": "2026-12-02T10:00:00.000Z"
   },
   {
-    "home_team": "Scotland W",
-    "away_team": "Sweden W",
-    "home_win": 4.6,
-    "draw": 3.65,
-    "away_win": 1.59,
-    "kickoff": "2026-12-01T19:25:00.000Z"
+    "home_team": "CLB Viettel",
+    "away_team": "Persib Bandung",
+    "home_win": 3.7,
+    "draw": 3.5,
+    "away_win": 1.79,
+    "kickoff": "2026-12-02T10:00:00.000Z"
   },
   {
-    "home_team": "Zeljeznicar",
-    "away_team": "FK Sloga Doboj",
-    "home_win": 2.16,
-    "draw": 2.95,
-    "away_win": 3.2,
-    "kickoff": "2026-12-01T19:30:00.000Z"
-  },
-  {
-    "home_team": "Lausanne-Sport",
-    "away_team": "Grasshoppers",
-    "home_win": 2.14,
-    "draw": 3.3,
-    "away_win": 2.9,
-    "kickoff": "2026-12-01T19:30:00.000Z"
-  },
-  {
-    "home_team": "Bangor 1876 FC",
-    "away_team": "Ruthin Town",
-    "home_win": 1.33,
-    "draw": 4.8,
-    "away_win": 6.4,
-    "kickoff": "2026-12-01T19:30:00.000Z"
-  },
-  {
-    "home_team": "Newport",
-    "away_team": "Walsall",
+    "home_team": "Jeonbuk Hyundai",
+    "away_team": "Gamba Osaka",
     "home_win": 2.26,
     "draw": 3.35,
-    "away_win": 2.8,
-    "kickoff": "2026-12-01T19:45:00.000Z"
+    "away_win": 2.65,
+    "kickoff": "2026-12-02T10:00:00.000Z"
   },
   {
-    "home_team": "Accrington",
-    "away_team": "Crewe",
+    "home_team": "Kahramanmaras Istiklalspor",
+    "away_team": "Erzurum BB",
+    "home_win": 4.9,
+    "draw": 4.2,
+    "away_win": 1.57,
+    "kickoff": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "home_team": "Daegu",
+    "away_team": "Hwaseong FC",
+    "home_win": 1.7,
+    "draw": 3.75,
+    "away_win": 3.9,
+    "kickoff": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "home_team": "Seoul E Land",
+    "away_team": "Busan I Park",
+    "home_win": 1.68,
+    "draw": 3.75,
+    "away_win": 3.95,
+    "kickoff": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "home_team": "CS Dong Thap",
+    "away_team": "Quang Ninh FC",
+    "home_win": 2.13,
+    "draw": 3.15,
+    "away_win": 3.0,
+    "kickoff": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "home_team": "Sanna Khanh Hoa",
+    "away_team": "BA Ria Vung Tau FC",
+    "home_win": 2.13,
+    "draw": 3.05,
+    "away_win": 3.1,
+    "kickoff": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "home_team": "Batman",
+    "away_team": "Malatya Yesilyurt Belediyespor",
+    "home_win": 1.41,
+    "draw": 4.8,
+    "away_win": 6.0,
+    "kickoff": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "home_team": "Adana 1954 FK",
+    "away_team": "Kasimpasa Erokspor",
+    "home_win": 1.52,
+    "draw": 4.4,
+    "away_win": 5.0,
+    "kickoff": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "home_team": "Silivrispor",
+    "away_team": "Bursaspor",
+    "home_win": 3.8,
+    "draw": 3.75,
+    "away_win": 1.82,
+    "kickoff": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "home_team": "Duzyurtspor",
+    "away_team": "Sariyer",
+    "home_win": 1.67,
+    "draw": 3.8,
+    "away_win": 4.6,
+    "kickoff": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "home_team": "Keciorengucu",
+    "away_team": "Mardin Buyuksehir Belediyespor",
+    "home_win": 2.16,
+    "draw": 3.65,
+    "away_win": 2.9,
+    "kickoff": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "home_team": "Sivasspor",
+    "away_team": "Muglaspor",
+    "home_win": 1.58,
+    "draw": 4.2,
+    "away_win": 4.8,
+    "kickoff": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "home_team": "Migori Youth FC",
+    "away_team": "3K FC",
+    "home_win": 1.99,
+    "draw": 3.15,
+    "away_win": 4.0,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Sporting Lisbon  U19",
+    "away_team": "Uniao De Leiria U19",
+    "home_win": 1.13,
+    "draw": 6.4,
+    "away_win": 12.0,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Anadolu Universitesi",
+    "away_team": "Samsunspor",
+    "home_win": 4.9,
+    "draw": 4.3,
+    "away_win": 1.55,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Sweden W U19",
+    "away_team": "Finland W U19",
+    "home_win": 1.59,
+    "draw": 3.85,
+    "away_win": 4.3,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "FC Struga Trim Lum",
+    "away_team": "FK Tikves Kavadarci",
+    "home_win": 2.0,
+    "draw": 3.15,
+    "away_win": 3.3,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Shkendija",
+    "away_team": "FK Arsimi 1973",
+    "home_win": 1.12,
+    "draw": 6.8,
+    "away_win": 13.0,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Davao Aguilas",
+    "away_team": "Kaya FC",
+    "home_win": 4.3,
+    "draw": 4.3,
+    "away_win": 1.52,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Legia II Warszawa",
+    "away_team": "Sandecja",
+    "home_win": 2.49,
+    "draw": 3.55,
+    "away_win": 2.28,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Dynamo Kiev",
+    "away_team": "FC Levy Bereg Kiev",
+    "home_win": 1.33,
+    "draw": 4.5,
+    "away_win": 7.2,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Mash AL Mubarek",
+    "away_team": "Neftchi Fargona",
+    "home_win": 9.8,
+    "draw": 5.6,
+    "away_win": 1.19,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "SQC Binh Dinh",
+    "away_team": "Binh Duong FC",
+    "home_win": 4.9,
+    "draw": 3.6,
+    "away_win": 1.57,
+    "kickoff": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "home_team": "Montenegro W",
+    "away_team": "Moldova W",
+    "home_win": 1.17,
+    "draw": 6.0,
+    "away_win": 10.0,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Orduspor 1967",
+    "away_team": "Fatih Karagumruk",
+    "home_win": 3.65,
+    "draw": 3.95,
+    "away_win": 1.81,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Bodrumspor",
+    "away_team": "Eskisehirspor",
+    "home_win": 1.43,
+    "draw": 4.7,
+    "away_win": 6.0,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Antalyaspor",
+    "away_team": "Bursa Yildirim Spor",
+    "home_win": 1.24,
+    "draw": 6.2,
+    "away_win": 8.8,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Macedonia W U19",
+    "away_team": "Serbia W U19",
+    "home_win": 4.4,
+    "draw": 4.1,
+    "away_win": 1.54,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "FK BSK Banja Luka",
+    "away_team": "Siroki Brijeg",
+    "home_win": 2.27,
+    "draw": 3.15,
+    "away_win": 2.8,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Slavonija",
+    "away_team": "Hajduk Split",
+    "home_win": 11.0,
+    "draw": 6.4,
+    "away_win": 1.15,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Jedinstvo BP",
+    "away_team": "Berane",
+    "home_win": 1.09,
+    "draw": 6.6,
+    "away_win": 19.0,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Vardar Skopje",
+    "away_team": "Bashkimi Kumanovo",
+    "home_win": 1.12,
+    "draw": 6.4,
+    "away_win": 13.0,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "FK Zemun",
+    "away_team": "Radnicki Nis",
+    "home_win": 2.7,
+    "draw": 3.1,
+    "away_win": 2.33,
+    "kickoff": "2026-12-02T12:00:00.000Z"
+  },
+  {
+    "home_team": "Port FC",
+    "away_team": "Kashima Antlers",
+    "home_win": 5.8,
+    "draw": 4.8,
+    "away_win": 1.37,
+    "kickoff": "2026-12-02T12:15:00.000Z"
+  },
+  {
+    "home_team": "Bursa Niluferspor",
+    "away_team": "Corum Bld",
+    "home_win": 4.6,
+    "draw": 4.1,
+    "away_win": 1.62,
+    "kickoff": "2026-12-02T12:30:00.000Z"
+  },
+  {
+    "home_team": "Kukesi",
+    "away_team": "KF Iliria Fushe-Kruje",
+    "home_win": 2.16,
+    "draw": 3.15,
+    "away_win": 2.9,
+    "kickoff": "2026-12-02T12:30:00.000Z"
+  },
+  {
+    "home_team": "Bylis",
+    "away_team": "KF Oriku",
+    "home_win": 1.19,
+    "draw": 4.9,
+    "away_win": 14.0,
+    "kickoff": "2026-12-02T12:30:00.000Z"
+  },
+  {
+    "home_team": "KS Burreli",
+    "away_team": "Flamurtari",
+    "home_win": 4.3,
+    "draw": 3.4,
+    "away_win": 1.68,
+    "kickoff": "2026-12-02T12:30:00.000Z"
+  },
+  {
+    "home_team": "Besa",
+    "away_team": "Sopoti Librazhd",
+    "home_win": 1.13,
+    "draw": 6.0,
+    "away_win": 14.0,
+    "kickoff": "2026-12-02T12:30:00.000Z"
+  },
+  {
+    "home_team": "Laci",
+    "away_team": "Din. Tirana",
+    "home_win": 2.65,
+    "draw": 3.05,
+    "away_win": 2.43,
+    "kickoff": "2026-12-02T12:30:00.000Z"
+  },
+  {
+    "home_team": "Brabrand IF",
+    "away_team": "AGF Aarhus",
+    "home_win": 7.4,
+    "draw": 5.0,
+    "away_win": 1.27,
+    "kickoff": "2026-12-02T12:30:00.000Z"
+  },
+  {
+    "home_team": "Nairobi United FC",
+    "away_team": "Tusker",
+    "home_win": 2.6,
+    "draw": 2.85,
+    "away_win": 2.95,
+    "kickoff": "2026-12-02T13:00:00.000Z"
+  },
+  {
+    "home_team": "Latte Dolce Calcio",
+    "away_team": "AS Aversa Normanna",
+    "home_win": 2.45,
+    "draw": 2.9,
+    "away_win": 2.75,
+    "kickoff": "2026-12-02T13:00:00.000Z"
+  },
+  {
+    "home_team": "Foolad Khuzestan",
+    "away_team": "Teraktor Sazi",
+    "home_win": 2.65,
+    "draw": 3.0,
+    "away_win": 2.46,
+    "kickoff": "2026-12-02T13:00:00.000Z"
+  },
+  {
+    "home_team": "Zanaco",
+    "away_team": "Nchanga Rangers",
+    "home_win": 1.82,
+    "draw": 3.0,
+    "away_win": 4.2,
+    "kickoff": "2026-12-02T13:00:00.000Z"
+  },
+  {
+    "home_team": "Konkola Blades",
+    "away_team": "FC Muza",
+    "home_win": 2.24,
+    "draw": 2.75,
+    "away_win": 3.2,
+    "kickoff": "2026-12-02T13:00:00.000Z"
+  },
+  {
+    "home_team": "Chirundu United",
+    "away_team": "Green Buffaloes",
+    "home_win": 2.5,
+    "draw": 2.65,
+    "away_win": 2.95,
+    "kickoff": "2026-12-02T13:00:00.000Z"
+  },
+  {
+    "home_team": "AC Milan U20",
+    "away_team": "Calcio Como Youth",
+    "home_win": 1.74,
+    "draw": 3.7,
+    "away_win": 3.65,
+    "kickoff": "2026-12-02T13:30:00.000Z"
+  },
+  {
+    "home_team": "US Albinoleffe U19",
+    "away_team": "PRO Vercelli Youth",
+    "home_win": 1.59,
+    "draw": 3.8,
+    "away_win": 4.4,
+    "kickoff": "2026-12-02T13:30:00.000Z"
+  },
+  {
+    "home_team": "Sampdoria Youth",
+    "away_team": "AC Renate Youth",
+    "home_win": 1.59,
+    "draw": 4.0,
+    "away_win": 4.2,
+    "kickoff": "2026-12-02T13:30:00.000Z"
+  },
+  {
+    "home_team": "SSC Napoli U20",
+    "away_team": "Bari Youth",
     "home_win": 2.02,
     "draw": 3.3,
-    "away_win": 3.3,
-    "kickoff": "2026-12-01T19:45:00.000Z"
+    "away_win": 3.15,
+    "kickoff": "2026-12-02T14:00:00.000Z"
   },
   {
-    "home_team": "Chesterfield",
-    "away_team": "Exeter",
-    "home_win": 1.52,
-    "draw": 4.0,
-    "away_win": 5.2,
-    "kickoff": "2026-12-01T19:45:00.000Z"
-  },
-  {
-    "home_team": "Gillingham",
-    "away_team": "Swindon Town",
-    "home_win": 1.91,
+    "home_team": "UD Leiria U23",
+    "away_team": "FC Felgueiras 1932 U23",
+    "home_win": 3.1,
     "draw": 3.4,
-    "away_win": 3.55,
-    "kickoff": "2026-12-01T19:45:00.000Z"
-  },
-  {
-    "home_team": "Northampton",
-    "away_team": "Fleetwood Town",
-    "home_win": 2.5,
-    "draw": 3.15,
-    "away_win": 2.6,
-    "kickoff": "2026-12-01T19:45:00.000Z"
-  },
-  {
-    "home_team": "Crawley Town",
-    "away_team": "Port Vale",
-    "home_win": 3.35,
-    "draw": 3.35,
     "away_win": 1.99,
-    "kickoff": "2026-12-01T19:45:00.000Z"
+    "kickoff": "2026-12-02T14:00:00.000Z"
   },
   {
-    "home_team": "Grimsby",
-    "away_team": "Colchester",
-    "home_win": 1.49,
+    "home_team": "GKS Tychy",
+    "away_team": "Chrobry Glogow",
+    "home_win": 2.1,
+    "draw": 3.3,
+    "away_win": 2.9,
+    "kickoff": "2026-12-02T14:00:00.000Z"
+  },
+  {
+    "home_team": "Qatar U23",
+    "away_team": "Kharaityat",
+    "home_win": 2.85,
+    "draw": 3.3,
+    "away_win": 2.15,
+    "kickoff": "2026-12-02T14:15:00.000Z"
+  },
+  {
+    "home_team": "Panthere Sportive",
+    "away_team": "Gazelle FA de Garoua",
+    "home_win": 1.61,
+    "draw": 3.65,
+    "away_win": 4.5,
+    "kickoff": "2026-12-02T14:30:00.000Z"
+  },
+  {
+    "home_team": "Macva Sabac",
+    "away_team": "Novi Pazar",
+    "home_win": 2.48,
+    "draw": 3.15,
+    "away_win": 2.5,
+    "kickoff": "2026-12-02T14:30:00.000Z"
+  },
+  {
+    "home_team": "Cukaricki St",
+    "away_team": "Javor Ivanjica",
+    "home_win": 1.6,
+    "draw": 3.65,
+    "away_win": 4.5,
+    "kickoff": "2026-12-02T14:30:00.000Z"
+  },
+  {
+    "home_team": "Radnik Surduluca",
+    "away_team": "FK Graficar Beograd",
+    "home_win": 1.37,
     "draw": 4.2,
-    "away_win": 5.2,
-    "kickoff": "2026-12-01T19:45:00.000Z"
+    "away_win": 6.6,
+    "kickoff": "2026-12-02T14:30:00.000Z"
   },
   {
-    "home_team": "Oldham",
-    "away_team": "Bristol Rovers",
-    "home_win": 2.37,
+    "home_team": "Estrela Amadora U23",
+    "away_team": "Rio Ave U23",
+    "home_win": 3.35,
+    "draw": 3.45,
+    "away_win": 1.88,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "Kocaelispor",
+    "away_team": "Serik Belediyespor",
+    "home_win": 1.06,
+    "draw": 11.0,
+    "away_win": 24.0,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "Skenderbeu",
+    "away_team": "FK Vora",
+    "home_win": 1.65,
+    "draw": 3.45,
+    "away_win": 4.5,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "FK Arsenal Dzerzhinsk",
+    "away_team": "Slutsk",
+    "home_win": 2.14,
+    "draw": 3.25,
+    "away_win": 2.9,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "EL Gouna FC",
+    "away_team": "Enppi Club",
+    "home_win": 3.1,
+    "draw": 2.85,
+    "away_win": 2.24,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "Doqarah FC",
+    "away_team": "Buqaa Amman",
+    "home_win": 2.9,
+    "draw": 3.05,
+    "away_win": 2.22,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "Sporting Lagos FC",
+    "away_team": "Rivers United FC",
+    "home_win": 2.35,
+    "draw": 3.1,
+    "away_win": 2.7,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "FK Teleoptik",
+    "away_team": "Partizan",
+    "home_win": 10.0,
+    "draw": 5.0,
+    "away_win": 1.21,
+    "kickoff": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "home_team": "Portugal W U19",
+    "away_team": "Turkey W U19",
+    "home_win": 1.08,
+    "draw": 7.2,
+    "away_win": 17.0,
+    "kickoff": "2026-12-02T16:00:00.000Z"
+  },
+  {
+    "home_team": "Karmiotissa",
+    "away_team": "Apoel Nicosia",
+    "home_win": 9.8,
+    "draw": 5.8,
+    "away_win": 1.2,
+    "kickoff": "2026-12-02T16:00:00.000Z"
+  },
+  {
+    "home_team": "FC Zlin",
+    "away_team": "Viktoria Plzen",
+    "home_win": 5.6,
+    "draw": 3.65,
+    "away_win": 1.5,
+    "kickoff": "2026-12-02T16:00:00.000Z"
+  },
+  {
+    "home_team": "AL Markhiya",
+    "away_team": "Al Mesaimeer",
+    "home_win": 1.58,
+    "draw": 3.8,
+    "away_win": 4.4,
+    "kickoff": "2026-12-02T16:30:00.000Z"
+  },
+  {
+    "home_team": "Kaiserslautern",
+    "away_team": "SC Freiburg",
+    "home_win": 5.2,
+    "draw": 4.4,
+    "away_win": 1.59,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Simmeringer SC",
+    "away_team": "LAC IC",
+    "home_win": 5.6,
+    "draw": 4.3,
+    "away_win": 1.41,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "FC Sarajevo",
+    "away_team": "Velez Mostar",
+    "home_win": 1.57,
+    "draw": 3.6,
+    "away_win": 5.0,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "FC Du Haut-Nkam",
+    "away_team": "Cotonsport",
+    "home_win": 2.18,
+    "draw": 3.15,
+    "away_win": 2.9,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Apollon Limassol",
+    "away_team": "Omonia Aradippou",
+    "home_win": 1.37,
+    "draw": 4.5,
+    "away_win": 6.4,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Olympiakos Nicosia FC",
+    "away_team": "Anorthosis Fam",
+    "home_win": 2.55,
+    "draw": 3.15,
+    "away_win": 2.5,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Slovan Liberec",
+    "away_team": "Banik Ostrava",
+    "home_win": 1.45,
+    "draw": 4.2,
+    "away_win": 5.6,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Eintracht Norderstedt",
+    "away_team": "Bremer SV",
+    "home_win": 2.35,
+    "draw": 3.4,
+    "away_win": 2.5,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Olympiakos",
+    "away_team": "Panathinaikos",
+    "home_win": 2.2,
+    "draw": 2.75,
+    "away_win": 3.35,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Niki Volou",
+    "away_team": "Marko",
+    "home_win": 2.33,
+    "draw": 2.85,
+    "away_win": 2.95,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Kifisias",
+    "away_team": "AE Larissa",
+    "home_win": 1.48,
+    "draw": 3.75,
+    "away_win": 5.6,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Atromitos FC",
+    "away_team": "Chrisoupolis",
+    "home_win": 1.09,
+    "draw": 7.0,
+    "away_win": 16.0,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Aris Salonica",
+    "away_team": "Panserraikos",
+    "home_win": 1.11,
+    "draw": 6.6,
+    "away_win": 14.0,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "OFI Crete",
+    "away_team": "Volos Nps",
+    "home_win": 1.72,
+    "draw": 3.4,
+    "away_win": 4.1,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "AEK Athens",
+    "away_team": "Asteras Tripolis",
+    "home_win": 1.22,
+    "draw": 5.2,
+    "away_win": 9.4,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "Kalamata FC",
+    "away_team": "PAOK FC",
+    "home_win": 5.4,
+    "draw": 3.8,
+    "away_win": 1.5,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "OKS Odra Opole",
+    "away_team": "Ruch Chorzow",
+    "home_win": 2.75,
+    "draw": 3.2,
+    "away_win": 2.26,
+    "kickoff": "2026-12-02T17:00:00.000Z"
+  },
+  {
+    "home_team": "AD Ceuta",
+    "away_team": "Cadiz CF",
+    "home_win": 2.7,
+    "draw": 3.35,
+    "away_win": 2.55,
+    "kickoff": "2026-12-02T17:30:00.000Z"
+  },
+  {
+    "home_team": "Amedspor",
+    "away_team": "Karsiyaka",
+    "home_win": 1.19,
+    "draw": 6.6,
+    "away_win": 12.0,
+    "kickoff": "2026-12-02T17:30:00.000Z"
+  },
+  {
+    "home_team": "Teuta Durres",
+    "away_team": "Vllaznia",
+    "home_win": 1.61,
+    "draw": 3.35,
+    "away_win": 5.0,
+    "kickoff": "2026-12-02T17:30:00.000Z"
+  },
+  {
+    "home_team": "Vienna Amateure",
+    "away_team": "TWL Elektra",
+    "home_win": 2.39,
+    "draw": 3.65,
+    "away_win": 2.35,
+    "kickoff": "2026-12-02T17:30:00.000Z"
+  },
+  {
+    "home_team": "SC Heerenveen",
+    "away_team": "De Treffers",
+    "home_win": 1.18,
+    "draw": 6.2,
+    "away_win": 11.0,
+    "kickoff": "2026-12-02T17:45:00.000Z"
+  },
+  {
+    "home_team": "Sant Andreu",
+    "away_team": "Eibar",
+    "home_win": 3.3,
+    "draw": 3.6,
+    "away_win": 2.08,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "Club Portugalete",
+    "away_team": "Deportivo La Coruna",
+    "home_win": 6.4,
+    "draw": 4.7,
+    "away_win": 1.45,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "Benfica Lisbon B",
+    "away_team": "Avs Futebol Sad",
+    "home_win": 1.65,
+    "draw": 3.8,
+    "away_win": 4.2,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "El Salvador",
+    "away_team": "Costa Rica W",
+    "home_win": 3.3,
+    "draw": 3.5,
+    "away_win": 2.12,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "ZED",
+    "away_team": "Wadi Degla",
+    "home_win": 2.7,
+    "draw": 2.9,
+    "away_win": 2.49,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "Bayern Munchen II",
+    "away_team": "DJK Vilzing",
+    "home_win": 1.75,
+    "draw": 3.8,
+    "away_win": 3.5,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "Yverdon-Sport FC",
+    "away_team": "FC Thun",
+    "home_win": 3.1,
+    "draw": 3.45,
+    "away_win": 1.97,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "FC Stade Lausanne-Ouchy",
+    "away_team": "FC Sion",
+    "home_win": 4.0,
+    "draw": 3.65,
+    "away_win": 1.67,
+    "kickoff": "2026-12-02T18:00:00.000Z"
+  },
+  {
+    "home_team": "FC Copenhagen",
+    "away_team": "FC Midtjylland",
+    "home_win": 2.03,
+    "draw": 3.1,
+    "away_win": 3.25,
+    "kickoff": "2026-12-02T18:30:00.000Z"
+  },
+  {
+    "home_team": "Maccabi Haifa",
+    "away_team": "Beitar Jerusalem",
+    "home_win": 2.34,
+    "draw": 3.6,
+    "away_win": 2.55,
+    "kickoff": "2026-12-02T18:30:00.000Z"
+  },
+  {
+    "home_team": "St. Gallen",
+    "away_team": "FC Lugano",
+    "home_win": 2.25,
+    "draw": 3.5,
+    "away_win": 2.55,
+    "kickoff": "2026-12-02T18:30:00.000Z"
+  },
+  {
+    "home_team": "FC Wil",
+    "away_team": "FC Luzern",
+    "home_win": 5.0,
+    "draw": 4.6,
+    "away_win": 1.43,
+    "kickoff": "2026-12-02T18:30:00.000Z"
+  },
+  {
+    "home_team": "CD Eldense",
+    "away_team": "Tenerife",
+    "home_win": 2.33,
+    "draw": 3.05,
+    "away_win": 3.3,
+    "kickoff": "2026-12-02T19:00:00.000Z"
+  },
+  {
+    "home_team": "Almeria",
+    "away_team": "Granada",
+    "home_win": 2.02,
+    "draw": 3.5,
+    "away_win": 3.6,
+    "kickoff": "2026-12-02T19:00:00.000Z"
+  },
+  {
+    "home_team": "CE Sabadell",
+    "away_team": "Sporting Gijon",
+    "home_win": 2.19,
+    "draw": 3.15,
+    "away_win": 3.5,
+    "kickoff": "2026-12-02T19:00:00.000Z"
+  },
+  {
+    "home_team": "Zamora",
+    "away_team": "Valladolid",
+    "home_win": 3.5,
+    "draw": 3.45,
+    "away_win": 2.07,
+    "kickoff": "2026-12-02T19:00:00.000Z"
+  },
+  {
+    "home_team": "Leonesa",
+    "away_team": "CD Castellon",
+    "home_win": 3.85,
+    "draw": 3.5,
+    "away_win": 1.94,
+    "kickoff": "2026-12-02T19:00:00.000Z"
+  },
+  {
+    "home_team": "Mirandes",
+    "away_team": "Leganes",
+    "home_win": 2.65,
     "draw": 3.3,
     "away_win": 2.65,
-    "kickoff": "2026-12-01T19:45:00.000Z"
+    "kickoff": "2026-12-02T19:00:00.000Z"
   },
   {
-    "home_team": "York City",
-    "away_team": "Shrewsbury",
-    "home_win": 1.77,
-    "draw": 3.5,
-    "away_win": 4.0,
-    "kickoff": "2026-12-01T19:45:00.000Z"
+    "home_team": "FC Eindhoven",
+    "away_team": "Quick Boys",
+    "home_win": 2.21,
+    "draw": 3.65,
+    "away_win": 2.7,
+    "kickoff": "2026-12-02T19:00:00.000Z"
   },
   {
-    "home_team": "Barnet",
-    "away_team": "Rotherham",
-    "home_win": 1.55,
+    "home_team": "Sunderland U21",
+    "away_team": "Anderlecht U21",
+    "home_win": 2.75,
     "draw": 4.1,
-    "away_win": 4.8,
-    "kickoff": "2026-12-01T19:45:00.000Z"
+    "away_win": 1.95,
+    "kickoff": "2026-12-02T19:00:00.000Z"
   }
 ]
